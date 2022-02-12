@@ -22,4 +22,6 @@ c) afterward, click on the addition (+) symbol coloured in yellow located at the
 
 d) click on the second amount (number) which will reflect also on the screen 
 
-e) finally, click on the ‘equal to’ sign which will calculate both automatically and show the answer on the screen. 
+e) finally, click on the ‘equal to’ = sign which will calculate both automatically and show the answer on the screen. 
+
+f) It will give you 3 which is the correct price of both coffee and sandwich 
